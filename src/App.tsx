@@ -35,7 +35,7 @@ const ProtectedRoute = ({
 
   useEffect(() => {
     if (!loading && currentUser) {
-      // If user is logged in but doesn't have the required role, redirect
+      // If user is logged in but doesn't have the required role, redirect Changed
       if (requiredRole && currentUser.role !== requiredRole) {
         toast({
           title: "Access Denied",
